@@ -1,4 +1,4 @@
-# Discere: Dhabhejde 2.0 🚀
+# Discere
 
 **Discere: Dhabhejde 2.0** is an interactive, web-based collaboration platform designed to bridge the gap between **students and teachers**. It provides a unified digital environment where educators can manage classrooms seamlessly and learners can access resources, collaborate, and communicate in real-time.
 
